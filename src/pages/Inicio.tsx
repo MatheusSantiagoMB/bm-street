@@ -10,20 +10,20 @@ import { useTitulo } from '../lib/util'
 
 function Hero() {
   return (
-    <section className="relative flex h-[calc(100svh-36px)] min-h-[600px] items-end overflow-hidden bg-preto text-cru">
-      <div className="hero-foto absolute inset-0 grid md:grid-cols-3">
-        <div className="hidden overflow-hidden md:block">
-          <Foto nome="bomber-oliva-3" alt="" prioridade sizes="34vw" className="size-full object-[50%_30%]" />
+    <section className="relative overflow-hidden md:flex md:h-[calc(100svh-36px)] md:min-h-[600px] md:items-end bg-preto text-cru">
+      <div className="hero-foto relative grid aspect-[8/7] grid-cols-3 md:absolute md:inset-0 md:aspect-auto">
+        <div className="overflow-hidden">
+          <Foto nome="bomber-oliva-3" alt="" prioridade sizes="(min-width:768px) 34vw, 50vw" className="size-full object-[50%_30%]" />
         </div>
         <div className="overflow-hidden">
-          <Foto nome="bomber-oliva-1" alt="Modelo com bomber e calça cargo verde-oliva sob uma estrutura de concreto" prioridade sizes="(min-width:768px) 34vw, 100vw" className="size-full object-[40%_55%]" />
+          <Foto nome="bomber-oliva-1" alt="Modelo com bomber e calça cargo verde-oliva sob uma estrutura de concreto" prioridade sizes="(min-width:768px) 34vw, 50vw" className="size-full object-[40%_55%]" />
         </div>
-        <div className="hidden overflow-hidden md:block">
-          <Foto nome="bomber-oliva-2" alt="" prioridade sizes="34vw" className="size-full object-[50%_20%]" />
+        <div className="overflow-hidden">
+          <Foto nome="bomber-oliva-2" alt="" prioridade sizes="(min-width:768px) 34vw, 50vw" className="size-full object-[82%_20%] md:object-[50%_20%]" />
         </div>
       </div>
-      <div className="absolute inset-0 bg-gradient-to-t from-preto via-preto/15 via-50% to-preto/35" />
-      <div className="miolo relative pb-8 sm:pb-12">
+      <div className="absolute inset-x-0 top-0 aspect-[8/7] bg-gradient-to-t from-preto via-preto/15 via-50% to-preto/35 md:inset-0 md:aspect-auto" />
+      <div className="miolo relative -mt-[13vw] pb-9 sm:pb-12 md:mt-0">
         <h1 className="titulo whitespace-nowrap text-[clamp(30px,11.2vw,190px)]">BM STREET</h1>
         <div className="mt-5 grid items-end gap-6 lg:grid-cols-[1fr_auto]">
           <div>
