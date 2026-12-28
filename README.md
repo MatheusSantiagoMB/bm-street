@@ -13,6 +13,12 @@ npm run dev
 ## 1. Conectar seus contatos
 
 Abra `src/config/site.ts` e preencha `instagram`, `whatsapp` e `email`.
+No mesmo arquivo, `outrasLojas` lista as outras lojas de que você participa. Elas aparecem no rodapé:
+
+```ts
+outrasLojas: [{ nome: 'Nome da loja', url: 'https://www.site.com.br' }],
+```
+
 Com o WhatsApp preenchido, o botão de finalizar passa a abrir a conversa com o pedido já escrito.
 
 ## 2. Trocar as fotos

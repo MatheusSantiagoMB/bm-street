@@ -1,5 +1,4 @@
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
 import { categorias, type Categoria, type Produto } from '../data/types'
 import { useCatalogo } from '../context/Catalogo'
 import { ProdutoCard } from './ProdutoCard'
@@ -14,7 +13,7 @@ const filtros: [Filtro, string][] = [
 const passa = (p: Produto, f: Filtro) =>
   f === 'todas' || (f === 'exclusivas' ? !!p.exclusiva : f === 'novidades' ? !!p.novidade : p.categoria === f)
 
-export function Loja({ limite }: { limite?: number }) {
+export function Loja() {
   const produtos = useCatalogo()
   const [filtro, setFiltro] = useState<Filtro>('todas')
   const [ordem, setOrdem] = useState('destaque')
@@ -25,7 +24,6 @@ export function Loja({ limite }: { limite?: number }) {
     if (ordem === 'maior') l.sort((a, b) => b.preco - a.preco)
     return l
   }, [produtos, filtro, ordem])
-  const visiveis = limite ? lista.slice(0, limite) : lista
 
   return (
     <>
@@ -44,8 +42,7 @@ export function Loja({ limite }: { limite?: number }) {
             </button>
           ))}
         </div>
-        {!limite && (
-          <label className="flex items-center gap-2 text-[15px]">
+        <label className="flex items-center gap-2 text-[15px]">
             <span className="text-grafite">Ordenar</span>
             <select value={ordem} onChange={(e) => setOrdem(e.target.value)} className="min-h-11 bg-transparent font-medium">
               <option value="destaque">Destaques</option>
@@ -53,20 +50,14 @@ export function Loja({ limite }: { limite?: number }) {
               <option value="maior">Maior preço</option>
             </select>
           </label>
-        )}
       </div>
       <p role="status" className="sr-only">{lista.length} peças encontradas</p>
-      {visiveis.length ? (
+      {lista.length ? (
         <div className="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-          {visiveis.map((p) => <ProdutoCard key={p.id} produto={p} />)}
+          {lista.map((p) => <ProdutoCard key={p.id} produto={p} />)}
         </div>
       ) : (
         <p className="py-16 text-lg">Nenhuma peça nesta categoria por enquanto.</p>
-      )}
-      {limite && (
-        <div className="mt-12 text-center">
-          <Link to="/colecao" className="botao border border-preto hover:bg-preto hover:text-cru">Ver a coleção completa</Link>
-        </div>
       )}
     </>
   )

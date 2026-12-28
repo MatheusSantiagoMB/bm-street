@@ -13,6 +13,12 @@ export const site = {
   /** Ex.: 'contato@bmstreet.com.br' */
   email: '',
 
+  /**
+   * Outras lojas de que você participa. Aparecem no rodapé de todas as páginas.
+   * Ex.: [{ nome: 'Nome da loja', url: 'https://www.site.com.br' }]
+   */
+  outrasLojas: [] as { nome: string; url: string }[],
+
   /** true = mostra o aviso de demonstração no topo e nas peças. Mude para false ao cadastrar as peças reais. */
   demonstracao: true,
 }

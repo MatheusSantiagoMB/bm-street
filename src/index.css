@@ -69,6 +69,8 @@
 @keyframes pagina { from { opacity: 0; } }
 
 .gaveta[open] { animation: gaveta .38s cubic-bezier(.2, .8, .2, 1); }
+.gaveta-esq[open] { animation: gaveta-esq .38s cubic-bezier(.2, .8, .2, 1); }
+@keyframes gaveta-esq { from { transform: translateX(-100%); } }
 @keyframes gaveta { from { transform: translateX(100%); } }
 
 .hero-foto img { animation: aproxima 2.2s cubic-bezier(.2, .7, .2, 1) both; }
