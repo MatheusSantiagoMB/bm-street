@@ -1,0 +1,80 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-preto: #151515;
+  --color-cru: #f4f0e8;
+  --color-cinza: #77736e;
+  --color-terra: #795c46;
+  --color-oliva: #59614a;
+  --color-grafite: #5c5853; /* cinza urbano escurecido, para texto pequeno sobre o cru */
+  --font-sans: 'Hanken Grotesk Variable', system-ui, sans-serif;
+  --font-titulo: 'Anybody Variable', 'Arial Black', sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  body { @apply bg-cru text-preto font-sans antialiased; font-size: 17px; line-height: 1.55; overflow-x: clip; }
+  button, [role='button'], select, summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  ::selection { background: var(--color-oliva); color: var(--color-cru); }
+  dialog { max-width: none; max-height: none; margin: 0; color: inherit; }
+  dialog::backdrop { background: rgb(21 21 21 / 0.55); }
+  html:has(dialog[open]) { overflow: hidden; }
+}
+
+@utility titulo {
+  font-family: var(--font-titulo);
+  font-stretch: 135%;
+  font-weight: 850;
+  line-height: 0.96;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  text-transform: uppercase;
+}
+@utility subtitulo {
+  font-family: var(--font-titulo);
+  font-stretch: 112%;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+}
+@utility miolo { width: 100%; max-width: 1480px; margin-inline: auto; padding-inline: clamp(18px, 4vw, 64px); }
+@utility secao { padding-block: clamp(72px, 10vw, 150px); }
+
+@utility botao {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 50px; padding: 12px 24px; font-weight: 650; font-size: 15px; text-align: center;
+  transition: background-color .25s, color .25s, border-color .25s;
+}
+@utility campo {
+  width: 100%; min-height: 50px; padding: 10px 0; font-size: 17px; background: transparent;
+  border-bottom: 1px solid currentColor; border-radius: 0;
+  &:focus { outline: none; box-shadow: 0 1px 0 currentColor; }
+}
+@utility link { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; &:hover { text-decoration-thickness: 2px; } }
+
+/* Arco da Igrejinha da Pampulha: moldura de foto */
+.arco { clip-path: url(#arco); }
+
+/* Entrada suave. Só anima onde o navegador liga a animação à rolagem; nos demais, tudo já aparece. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .surge { animation: surge linear both; animation-timeline: view(); animation-range: entry 0% entry 45%; }
+  }
+}
+@keyframes surge { from { opacity: 0.15; transform: translateY(36px); } }
+
+.pagina { animation: pagina .45s ease-out; }
+@keyframes pagina { from { opacity: 0; } }
+
+.gaveta[open] { animation: gaveta .38s cubic-bezier(.2, .8, .2, 1); }
+@keyframes gaveta { from { transform: translateX(100%); } }
+
+.hero-foto img { animation: aproxima 2.2s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes aproxima { from { transform: scale(1.07); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { animation: none !important; transition: none !important; }
+}

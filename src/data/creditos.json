@@ -1,0 +1,137 @@
+{
+  "costura": {
+    "autor": "Alexander Grey",
+    "fonte": "https://unsplash.com/photos/person-in-gray-shirt-sewing-TAZUc51iPUM",
+    "licenca": "Unsplash License"
+  },
+  "corte": {
+    "autor": "SIL Group",
+    "fonte": "https://unsplash.com/photos/a-person-cutting-a-piece-of-fabric-with-a-pair-of-scissors-oshVSMH6JZQ",
+    "licenca": "Unsplash License"
+  },
+  "ponto": {
+    "autor": "Elio Santos",
+    "fonte": "https://unsplash.com/photos/hands-sewing-white-fabric-5ZQn_gWKvLE",
+    "licenca": "Unsplash License"
+  },
+  "alfaiate": {
+    "autor": "Salvador Godoy",
+    "fonte": "https://unsplash.com/photos/person-in-black-suit-holding-brown-leather-bag-ksLWYYmK-0k",
+    "licenca": "Unsplash License"
+  },
+  "bomber-oliva-2": {
+    "autor": "Tuan anh Le",
+    "fonte": "https://unsplash.com/photos/person-in-green-bomber-jacket-leaning-G1pmCNNXI2k",
+    "licenca": "Unsplash License"
+  },
+  "parka-1": {
+    "autor": "Kyle Loftus",
+    "fonte": "https://unsplash.com/photos/person-wearing-brown-zip-up-jacket-about-to-close-the-zipper-Td9K-kMM4SQ",
+    "licenca": "Unsplash License"
+  },
+  "jaqueta-terra-1": {
+    "autor": "Shubham Mourya",
+    "fonte": "https://unsplash.com/photos/man-in-brown-jacket-and-shirt-IAhc3_3lftE",
+    "licenca": "Unsplash License"
+  },
+  "camiseta-branca-2": {
+    "autor": "Sahil Moosa",
+    "fonte": "https://unsplash.com/photos/man-in-white-crew-neck-t-shirt-m1MRYp556Ew",
+    "licenca": "Unsplash License"
+  },
+  "croquis": {
+    "autor": "Ali Pli",
+    "fonte": "https://unsplash.com/photos/sketches-of-clothing-designs-with-pencils-and-markers-aTqIUL_b2Lc",
+    "licenca": "Unsplash License"
+  },
+  "camisa-listrada-2": {
+    "autor": "Arlind Photography",
+    "fonte": "https://unsplash.com/photos/man-in-striped-shirt-with-watch-a6xsSPY66rY",
+    "licenca": "Unsplash License"
+  },
+  "bomber-oliva-1": {
+    "autor": "Tuan anh Le",
+    "fonte": "https://unsplash.com/photos/person-in-green-bomber-jacket-UmxUs4QFhtQ",
+    "licenca": "Unsplash License"
+  },
+  "camisa-linho-1": {
+    "autor": "tian dayong",
+    "fonte": "https://unsplash.com/photos/a-white-shirt-hanging-on-a-clothes-line-S4f4apZd-hA",
+    "licenca": "Unsplash License"
+  },
+  "parka-2": {
+    "autor": "Kyle Loftus",
+    "fonte": "https://unsplash.com/photos/person-zipping-up-brown-hoodie-J0_zD2kN2hI",
+    "licenca": "Unsplash License"
+  },
+  "camisa-listrada-3": {
+    "autor": "Arlind Photography",
+    "fonte": "https://unsplash.com/photos/person-wearing-striped-shirt-and-watch-DovyQHJlB6E",
+    "licenca": "Unsplash License"
+  },
+  "bh-centro": {
+    "autor": "Gustavo Hvenegaard",
+    "fonte": "https://unsplash.com/photos/cityscape-with-tall-buildings-and-distant-mountains-Gvvf0LqeT4A",
+    "licenca": "Unsplash License"
+  },
+  "camiseta-preta-1": {
+    "autor": "abolfazl babaei",
+    "fonte": "https://unsplash.com/photos/man-in-black-t-shirt-and-jeans-looking-over-shoulder-jRDUsBsaVkk",
+    "licenca": "Unsplash License"
+  },
+  "camisa-listrada-1": {
+    "autor": "Arlind Photography",
+    "fonte": "https://unsplash.com/photos/person-in-striped-shirt-with-watch-v3v44H2SPQ8",
+    "licenca": "Unsplash License"
+  },
+  "pantalona-1": {
+    "autor": "Laura Oliveira",
+    "fonte": "https://unsplash.com/photos/a-woman-in-a-white-top-and-green-pants-moEtNGG8tM4",
+    "licenca": "Unsplash License"
+  },
+  "maquina-antiga": {
+    "autor": "Zeynep S.",
+    "fonte": "https://unsplash.com/photos/black-and-silver-vintage-camera-Sks9CKJRNMI",
+    "licenca": "Unsplash License"
+  },
+  "bomber-oliva-3": {
+    "autor": "Tuan anh Le",
+    "fonte": "https://unsplash.com/photos/person-walking-past-parked-suv-cWQ1EovYWuo",
+    "licenca": "Unsplash License"
+  },
+  "bh-pampulha": {
+    "autor": "Dayane Caldeira",
+    "fonte": "https://unsplash.com/photos/a-blue-and-white-building-sitting-under-a-tree-AHelpBOtamI",
+    "licenca": "Unsplash License"
+  },
+  "camiseta-branca-1": {
+    "autor": "Sahil Moosa",
+    "fonte": "https://unsplash.com/photos/man-in-white-crew-neck-t-shirt-s27B05TjXxw",
+    "licenca": "Unsplash License"
+  },
+  "bh-liberdade": {
+    "autor": "Thay Pellerin",
+    "fonte": "https://unsplash.com/photos/white-and-gray-stone-building-KCcrQM9A6ow",
+    "licenca": "Unsplash License"
+  },
+  "bh-niemeyer": {
+    "autor": "Próxima Etapa",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_Niemeyer_na_Pra%C3%A7a_da_Liberdade.jpg",
+    "licenca": "CC BY-SA 4.0"
+  },
+  "bh-jk": {
+    "autor": "EditorFFWD",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Conjunto_JK_.jpg",
+    "licenca": "CC BY-SA 4.0"
+  },
+  "bh-viaduto": {
+    "autor": "Antonio Thomás Koenigkam Oliveira from Belo Horizonte, Brazil",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Belo_Horizonte_(37850814482).jpg",
+    "licenca": "CC BY 2.0"
+  },
+  "bh-baile": {
+    "autor": "Raquel Mendes Silva",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Casa_do_Baile_-_conjunto_arquitet%C3%B4nico_e_paisag%C3%ADstico_da_Pampulha.JPG",
+    "licenca": "CC BY-SA 4.0"
+  }
+}
