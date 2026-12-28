@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Foto } from '../components/Foto'
-import { ProdutoCompacto } from '../components/ProdutoCompacto'
+import { Carrossel } from '../components/Carrossel'
 import { useCatalogo } from '../context/Catalogo'
 import { useTitulo } from '../lib/util'
 
@@ -42,11 +42,9 @@ export default function Inicio() {
     <>
       <Hero />
 
-      <section id="colecao" aria-label="Coleção" className="miolo pb-16 pt-5 lg:pb-24">
-        <div className="grid grid-cols-2 gap-x-3 gap-y-9 sm:gap-x-4 lg:grid-cols-4">
-          {produtos.slice(0, 8).map((p) => <ProdutoCompacto key={p.id} produto={p} />)}
-        </div>
-        <div className="mt-12 text-center">
+      <section id="colecao" aria-label="Coleção" className="pb-14 pt-5 lg:pb-20">
+        <Carrossel produtos={produtos} />
+        <div className="mt-9 text-center">
           <Link to="/colecao" className="botao border border-preto hover:bg-preto hover:text-cru">Ver toda a coleção</Link>
         </div>
       </section>

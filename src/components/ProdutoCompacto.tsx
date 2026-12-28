@@ -6,7 +6,7 @@ import { useSacola } from '../context/Sacola'
 import { disponibilidade, estoqueDe, moeda, totalEstoque } from '../lib/util'
 import { Foto } from './Foto'
 
-const sizes = '(min-width: 1024px) 24vw, 48vw'
+const sizes = '(min-width: 1024px) 24vw, (min-width: 640px) 38vw, 64vw'
 
 /** Card enxuto da página inicial: foto, nome, preço, tamanho e sacola. */
 export function ProdutoCompacto({ produto: p }: { produto: Produto }) {
