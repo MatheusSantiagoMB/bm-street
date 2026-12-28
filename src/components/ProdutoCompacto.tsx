@@ -6,7 +6,7 @@ import { useSacola } from '../context/Sacola'
 import { disponibilidade, estoqueDe, moeda, totalEstoque } from '../lib/util'
 import { Foto } from './Foto'
 
-const sizes = '(min-width: 1024px) 24vw, (min-width: 640px) 38vw, 64vw'
+const sizes = '(min-width: 1024px) 24vw, (min-width: 640px) 38vw, 68vw'
 
 /** Card enxuto da página inicial: foto, nome, preço, tamanho e sacola. */
 export function ProdutoCompacto({ produto: p }: { produto: Produto }) {
@@ -25,7 +25,7 @@ export function ProdutoCompacto({ produto: p }: { produto: Produto }) {
 
   return (
     <article>
-      <Link to={url} className="group relative block aspect-[4/5] overflow-hidden bg-cinza/20" tabIndex={-1} aria-hidden>
+      <Link to={url} className="group relative block aspect-[3/4] overflow-hidden bg-cinza/20" tabIndex={-1} aria-hidden>
         <Foto nome={capa.nome} alt="" sizes={sizes} className="size-full" />
         {segunda && (
           <Foto nome={segunda.nome} alt="" sizes={sizes} className="absolute inset-0 size-full opacity-0 transition-opacity duration-500 [@media(hover:hover)]:group-hover:opacity-100" />
@@ -36,7 +36,7 @@ export function ProdutoCompacto({ produto: p }: { produto: Produto }) {
       </h3>
       <p className="text-[15px] tabular-nums">{moeda(p.preco)}</p>
       {totalEstoque(p) > 0 ? (
-        <div className="mt-2.5 flex max-w-60">
+        <div className="mt-2.5 flex sm:max-w-60">
           <label htmlFor={id} className="sr-only">Tamanho de {p.nome}</label>
           <select
             id={id}

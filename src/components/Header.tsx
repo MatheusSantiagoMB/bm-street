@@ -6,7 +6,7 @@ import { useSacola } from '../context/Sacola'
 import { Dialogo } from './Dialogo'
 import { Brises, Logo } from './Marca'
 
-const menu = [
+export const menu = [
   { para: '/', nome: 'Início' },
   { para: '/colecao', nome: 'Coleção' },
   { para: '/sobre', nome: 'Sobre a marca' },
@@ -41,31 +41,49 @@ export function Header() {
           transparente ? 'text-cru' : 'bg-cru text-preto shadow-[0_1px_0_rgb(21_21_21/0.12)]'
         }`}
       >
-        <div className="miolo grid h-[68px] grid-cols-[1fr_auto_1fr] items-center">
-          <div className="flex items-center gap-7 text-[15px] font-semibold">
-            <button onClick={() => setMenuAberto(true)} className="-ml-3 flex min-h-12 items-center gap-2 px-3" aria-label="Abrir menu">
-              <Menu size={22} strokeWidth={1.75} />
-              <span className="hidden sm:inline">Menu</span>
-            </button>
-            <NavLink to="/colecao" className="hidden underline-offset-8 decoration-2 hover:underline aria-[current=page]:underline md:inline">Ver tudo</NavLink>
-          </div>
+        <div className="miolo flex h-[68px] items-center justify-between gap-6">
           <Link to="/" aria-label="BM STREET, página inicial">
             <Logo className="text-lg sm:text-xl" />
           </Link>
-          <button
-            onClick={() => setAberta(true)}
-            className="relative -mr-3 grid size-12 place-items-center justify-self-end"
-            aria-label={`Abrir sacola, ${quantidade} ${quantidade === 1 ? 'item' : 'itens'}`}
-          >
-            <ShoppingBag size={22} strokeWidth={1.75} />
-            {quantidade > 0 && (
-              <span className="absolute right-0.5 top-1 grid h-5 min-w-5 place-items-center rounded-full bg-terra px-1 text-xs font-bold text-cru">{quantidade}</span>
-            )}
-          </button>
+          <nav aria-label="Principal" className="ml-auto hidden gap-8 md:flex">
+            {menu.map((m) => (
+              <NavLink
+                key={m.para}
+                to={m.para}
+                className={({ isActive }) =>
+                  `py-2 text-[15px] font-medium underline-offset-8 decoration-2 hover:underline ${isActive ? 'underline' : ''}`
+                }
+              >
+                {m.nome}
+              </NavLink>
+            ))}
+          </nav>
+          <div className="flex items-center">
+            <button
+              onClick={() => setAberta(true)}
+              className="relative grid size-12 place-items-center"
+              aria-label={`Abrir sacola, ${quantidade} ${quantidade === 1 ? 'item' : 'itens'}`}
+            >
+              <ShoppingBag size={22} strokeWidth={1.75} />
+              {quantidade > 0 && (
+                <span className="absolute right-0.5 top-1 grid h-5 min-w-5 place-items-center rounded-full bg-terra px-1 text-xs font-bold text-cru">
+                  {quantidade}
+                </span>
+              )}
+            </button>
+            <button onClick={() => setMenuAberto(true)} className="-mr-3 grid size-12 place-items-center md:hidden" aria-label="Abrir menu">
+              <Menu size={24} strokeWidth={1.75} />
+            </button>
+          </div>
         </div>
       </header>
 
-      <Dialogo aberto={menuAberto} aoFechar={() => setMenuAberto(false)} rotulo="Menu" className="gaveta-esq h-dvh w-full overflow-hidden bg-preto text-cru sm:max-w-[460px]">
+      <Dialogo
+        aberto={menuAberto}
+        aoFechar={() => setMenuAberto(false)}
+        rotulo="Menu"
+        className="gaveta h-dvh w-full overflow-hidden bg-preto text-cru"
+      >
         <div className="miolo flex h-full flex-col">
           <div className="flex h-[68px] shrink-0 items-center justify-between">
             <Logo className="text-lg" />
@@ -73,12 +91,14 @@ export function Header() {
               <X size={26} strokeWidth={1.75} />
             </button>
           </div>
-          <nav aria-label="Principal" className="mt-8 grid gap-1">
+          <nav aria-label="Menu móvel" className="mt-10 grid gap-1">
             {menu.map((m) => (
-              <Link key={m.para} to={m.para} onClick={() => setMenuAberto(false)} className="titulo py-3 text-[clamp(23px,7vw,34px)]">{m.nome}</Link>
+              <Link key={m.para} to={m.para} onClick={() => setMenuAberto(false)} className="titulo py-3 text-[clamp(24px,8vw,48px)]">
+                {m.nome}
+              </Link>
             ))}
           </nav>
-          <Brises className="-mx-16 mt-auto h-36 w-[calc(100%+128px)] shrink-0 text-oliva" linhas={8} />
+          <Brises className="-mx-6 mt-auto h-36 w-[calc(100%+48px)] shrink-0 text-oliva" linhas={8} />
         </div>
       </Dialogo>
     </>

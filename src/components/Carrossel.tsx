@@ -42,7 +42,7 @@ export function Carrossel({ produtos }: { produtos: Produto[] }) {
         className="trilho relative flex snap-x snap-mandatory gap-3 overflow-x-auto pb-1 [scrollbar-width:none] focus-visible:-outline-offset-2 sm:gap-4"
       >
         {produtos.map((p) => (
-          <li key={p.id} className="w-[64vw] max-w-[380px] shrink-0 snap-start sm:w-[38vw] lg:w-[23.5vw]">
+          <li key={p.id} className="w-[68vw] max-w-[380px] shrink-0 snap-start sm:w-[38vw] lg:w-[23.5vw]">
             <ProdutoCompacto produto={p} />
           </li>
         ))}
@@ -51,7 +51,7 @@ export function Carrossel({ produtos }: { produtos: Produto[] }) {
         <div className="h-0.5 flex-1 bg-preto/15" aria-hidden>
           <div className="h-full origin-left bg-preto" style={{ transform: `scaleX(${pos.feito})` }} />
         </div>
-        <div className="hidden gap-2 sm:flex">
+        <div className="flex gap-2">
           <button disabled={pos.inicio} onClick={() => andar(-1)} className={seta} aria-label="Peças anteriores"><ArrowLeft size={20} strokeWidth={1.75} /></button>
           <button disabled={pos.fim} onClick={() => andar(1)} className={seta} aria-label="Próximas peças"><ArrowRight size={20} strokeWidth={1.75} /></button>
         </div>

@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import { Editorial } from '../components/Editorial'
 import { Foto } from '../components/Foto'
 import { Manifesto } from '../components/Manifesto'
 import { Processo } from '../components/Processo'
@@ -11,8 +10,7 @@ export default function Sobre() {
     <>
       <Manifesto nivel="h1" />
       <Processo />
-      <Editorial />
-      <section className="secao bg-terra text-cru">
+      <section className="secao bg-oliva text-cru">
         <div className="miolo grid items-center gap-12 md:grid-cols-2 lg:gap-24">
           <Foto nome="bh-baile" alt="Marquise ondulada da Casa do Baile, na Pampulha" sizes="(min-width:768px) 46vw, 92vw" className="arco aspect-[4/5] w-full contrast-110 grayscale" />
           <div>
